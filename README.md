@@ -2,6 +2,10 @@
 
 Stage lights and warm noise. A dark theme for [Omarchy](https://omarchy.org).
 
+![Encore preview](preview.png)
+
+The preview is a drawing of the theme in use, not a screenshot.
+
 ## Install
 
 ```bash
